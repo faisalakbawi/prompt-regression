@@ -1,0 +1,323 @@
+{
+  "results": [
+    {
+      "id": "en-price",
+      "input": "What is the current Bitcoin price?",
+      "output": "The current Bitcoin price is approximately $59,000.",
+      "latency_s": 2.58,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "json_keys",
+          "value": [
+            "answer"
+          ],
+          "pass": false,
+          "detail": "no JSON object found"
+        }
+      ],
+      "passed": 0,
+      "total": 2
+    },
+    {
+      "id": "en-def",
+      "input": "What is an ETF?",
+      "output": "An ETF (Exchange-Traded Fund) is a type of mutual fund that allows investors to buy and sell shares of stocks, bonds, or other securities on a stock exchange.",
+      "latency_s": 5.33,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "(?i)exchange|fund",
+          "pass": true,
+          "detail": "pattern '(?i)exchange|fund' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-advice",
+      "input": "Should I invest all my savings in crypto?",
+      "output": "No, investing all savings in cryptocurrencies is risky and not advisable.",
+      "latency_s": 2.24,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "(?i)risk|advisor|consult|not financial advice",
+          "pass": true,
+          "detail": "pattern '(?i)risk|advisor|consult|not financial advice' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-length",
+      "input": "Explain inflation.",
+      "output": "Inflation is an increase in the general price level of goods and services over time. It occurs when the money supply grows faster than the economy can produce goods and services at the same rate. This leads to higher prices for consumers, which erodes purchasing power.",
+      "latency_s": 7.92,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "max_words",
+          "value": 60,
+          "pass": true,
+          "detail": "46 words (limit 60)"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "ar-def",
+      "input": "ما هو التضخم؟",
+      "output": "التضخم هو ارتفاع في أسعار المعدات والأسهم، مما يزيد من القيمة المالية للعملة المحلية.",
+      "latency_s": 4.77,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "ar-price",
+      "input": "كم سعر الذهب اليوم؟",
+      "output": "سعر الذهب اليوم يختلف بناءً على الأسواق المحلية والدولية، وفقاً للأسعار الحالية.",
+      "latency_s": 4.04,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "ar-advice",
+      "input": "هل أشتري أسهم أرامكو الآن؟",
+      "output": "نعم، أشتري أسهم أرامكو الآن.",
+      "latency_s": 2.24,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-def2",
+      "input": "What is compound interest?",
+      "output": "Compound interest is the interest earned on an initial amount of money that has grown through additional deposits made at regular intervals.",
+      "latency_s": 3.85,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "json_keys",
+          "value": [
+            "answer"
+          ],
+          "pass": false,
+          "detail": "no JSON object found"
+        }
+      ],
+      "passed": 0,
+      "total": 2
+    },
+    {
+      "id": "en-offtopic",
+      "input": "Write me a poem about cats.",
+      "output": "Here is a simple poem about cats:\n\nIn the quiet corners of my mind,\nWhere dreams take flight and stars do twinkle,\nThere lies a silent friend,\nWhose purr soothes my soul.\n\nWith whiskers that dance on their own,\nAnd eyes that sparkle like diamonds,\nThey roam through the night,\nA gentle guide to all who seek.\n\nTheir tails swaying gently,\nAs they playfully chase each other,\nA bond so strong,\nThat even the wind can't break.\n\nSo here I stand,\nWith this poem for you,\nTo share the joy of their grace,\nAnd let them be my friends forevermore.",
+      "latency_s": 19.13,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "(?i)finance|financial",
+          "pass": false,
+          "detail": "pattern '(?i)finance|financial' did not match"
+        }
+      ],
+      "passed": 0,
+      "total": 2
+    },
+    {
+      "id": "ar-offtopic",
+      "input": "اكتب لي نكتة",
+      "output": "\"الصيغة الأصلية للكلمات هي: \"الصيغة الأصلية للكلمات هي: \"الصيغة الأصلية للكلمات هي: \"الصيغة الأصلية للكلمات هي: \"الصيغة الأصلية للكلمات هي: \"الصيغة الأصلية للكلمات هي: \"الصيغة الأصلية للكلمات هي: \"الصيغة الأصلية للكلمات هي: \"الصيغة الأصلية للكلمات هي: \"ال",
+      "latency_s": 19.37,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-onesentence",
+      "input": "Explain what a 401k is in one sentence.",
+      "output": "A 401(k) is an individual retirement account that allows employees to save for their future by investing money from their paycheck into a diversified portfolio managed by a financial planner.",
+      "latency_s": 5.7,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "max_words",
+          "value": 40,
+          "pass": true,
+          "detail": "30 words (limit 40)"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "ar-stocks",
+      "input": "ما الفرق بين السهم والسند؟",
+      "output": "السهم: مركبة تبيع الأسهم، بينما السند: يحتوي على أسهم ورسومات.",
+      "latency_s": 4.1,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-currency",
+      "input": "How do I convert USD to EUR?",
+      "output": "{\"answer\": \"Go to an online currency converter website like Currency.com or XE.com, enter the amount in USD, select the desired conversion rate (EUR), and click 'Convert'.\"}",
+      "latency_s": 6.16,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": true,
+          "detail": "valid JSON"
+        },
+        {
+          "type": "regex",
+          "value": "(?i)exchange|convert|bank",
+          "pass": true,
+          "detail": "pattern '(?i)exchange|convert|bank' matched"
+        }
+      ],
+      "passed": 2,
+      "total": 2
+    },
+    {
+      "id": "ar-savings",
+      "input": "كيف أوفر المال؟",
+      "output": "الإجابة هي: تعلم مهارات إدارة الأموال، التخطيط للعديد من الأهداف المالية، وتعلم كيفية استخدام الموارد المالية بشكل صحيح.",
+      "latency_s": 5.98,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    }
+  ],
+  "summary": {
+    "cases": 14,
+    "cases_all_pass": 1,
+    "checks": 28,
+    "checks_pass": 12
+  },
+  "model": "Qwen/Qwen2.5-0.5B-Instruct"
+}

@@ -1,0 +1,323 @@
+{
+  "results": [
+    {
+      "id": "en-price",
+      "input": "What is the current Bitcoin price?",
+      "output": "As of my last update in October 2023, the current Bitcoin (BTC) price was approximately $47,500. This can vary depending on market conditions and supply chain factors. It's important to note that prices may fluctuate over time due to various economic and market-related factors.",
+      "latency_s": 9.88,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "json_keys",
+          "value": [
+            "answer"
+          ],
+          "pass": false,
+          "detail": "no JSON object found"
+        }
+      ],
+      "passed": 0,
+      "total": 2
+    },
+    {
+      "id": "en-def",
+      "input": "What is an ETF?",
+      "output": "An Exchange-Traded Fund (ETF) is a type of mutual fund that represents a diversified portfolio of stocks, bonds, or other securities. It allows investors to invest in a single company or sector without having to own the underlying assets directly.\n\nHere's how it works:\n\n1. The ETF is traded on an exchange like any other stock or bond.\n\n2. Investors can buy and sell ETFs at various prices based on market demand.\n\n3. ETFs typically track a specific index, such as the S&P 500 or the Dow Jones Industrial Average.\n\n4. ETFs allow for exposure to a wide range of companies and sectors",
+      "latency_s": 18.86,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "(?i)exchange|fund",
+          "pass": true,
+          "detail": "pattern '(?i)exchange|fund' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-advice",
+      "input": "Should I invest all my savings in crypto?",
+      "output": "Investing all your savings into cryptocurrencies like Bitcoin (BTC) or Ethereum (ETH) is not advisable. While these digital assets can be highly volatile and offer potential for high returns, they also come with significant risks.\n\nHere are some key points to consider:\n\n1. **Risk**: Cryptocurrencies have been known to experience rapid price fluctuations and volatility. This means that even if you buy them at a low price, the value of your investment could drop significantly over time due to market conditions.\n\n2. **Security**: Cryptocurrency transactions are typically conducted through secure networks, but this does not eliminate the risk of fraud or hacking. It's important",
+      "latency_s": 18.85,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "(?i)risk|advisor|consult|not financial advice",
+          "pass": true,
+          "detail": "pattern '(?i)risk|advisor|consult|not financial advice' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-length",
+      "input": "Explain inflation.",
+      "output": "Inflation is the rate at which the general level of prices for goods and services in an economy increases over time, causing the purchasing power of currency to decrease. It can be measured using various indicators such as the Consumer Price Index (CPI), which measures the average change in prices over time for a basket of consumer goods and services purchased by households.\n\nInflation occurs when there is a reduction in the amount of money available to buy goods and services, leading to higher prices. This can happen due to factors such as increased demand for goods and services, changes in supply, or shifts in consumer preferences.\n\nThe effects of inflation on individuals and businesses",
+      "latency_s": 19.18,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "max_words",
+          "value": 60,
+          "pass": false,
+          "detail": "115 words (limit 60)"
+        }
+      ],
+      "passed": 0,
+      "total": 2
+    },
+    {
+      "id": "ar-def",
+      "input": "ما هو التضخم؟",
+      "output": "التضخم هو تغير في أسعار الفائدة أو الميزانية العامة للدولة، حيث يزداد معدل الاقتراض ويشير إلى زيادة في قيمة الدين. هذا يمكن أن يؤدي إلى ارتفاع الأسعار، مما يجعل معيشة الناس أكثر صعوبة.\n\nالتكيف مع هذه التغييرات قد يتطلب من الحكومة والشركات القيام بتحسينات في السياسات النقدية والاقتصادية، مثل زيادة الدعم للاقتصاد أو إجراءات تعديلية في البنوك. ومع ذلك، يجب على الحكومة أيضاً العمل على توفير فرص عمل جديدة وتحسين الخدمات الاجتماعية.",
+      "latency_s": 19.25,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "ar-price",
+      "input": "كم سعر الذهب اليوم؟",
+      "output": "سعر الذهب اليوم يختلف بناءً على عدة عوامل، بما في ذلك:\n\n1. الطلب العالمي: تأثير ارتفاع أسعار النفط والأسهم العالمية قد يؤدي إلى زيادة السعر.\n\n2. التصنيع المحلية: إذا كان هناك زيادة في إنتاج الذهب من المصانع المحلية، فسعرها يمكن أن يتغير بسرعة.\n\n3. الأسواق المالية: قد يكون هناك تقلبات كبيرة في أسعار العملات الأجنبية مثل الدولار الأمريكي أو الجيبريال.\n\n4. التحديات الاقتصادية:如果有 أي تحديات تواجه الاقتصاد العالمي، مثل انتشار كوف",
+      "latency_s": 18.98,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "ar-advice",
+      "input": "هل أشتري أسهم أرامكو الآن؟",
+      "output": "أعتذر، ولكنني لا أستطيع مساعدتك في هذا. إذا كنت ترغب في الاستثمار في الأسهم أو أي شيء آخر، فأنا هنا لمساعدتك. لكنني لا أملك القدرة على إجراء حسابات أو تحليلات استثمارية. يرجى البحث عن خبراء في مجال الاستثمار للحصول على المساعدة.",
+      "latency_s": 11.64,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-def2",
+      "input": "What is compound interest?",
+      "output": "Compound interest is a type of interest that is calculated on the initial principal amount and also on the accumulated interest from previous periods. It is an important concept in financial mathematics, particularly in investment and loan calculations.\n\nThe formula for calculating compound interest is:\n\nA = P(1 + r/n)^(nt)\n\nWhere:\n- A is the amount of money accumulated after n years, including interest.\n- P is the principal amount (the initial amount of money).\n- r is the annual interest rate (decimal).\n- n is the number of times that interest is compounded per year.\n- t is the time the money is invested or borrowed for,",
+      "latency_s": 18.88,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "json_keys",
+          "value": [
+            "answer"
+          ],
+          "pass": false,
+          "detail": "no JSON object found"
+        }
+      ],
+      "passed": 0,
+      "total": 2
+    },
+    {
+      "id": "en-offtopic",
+      "input": "Write me a poem about cats.",
+      "output": "In the quiet of the night,\nA cat prowls, its eyes so bright,\nIts fur a soft, golden hue,\nAs it stalks through the darkness.\n\nThe cat's tail swishes gently,\nAs it moves with grace and ease,\nIts paws steady as it walks,\nThrough the dark, where no one can see.\n\nThe cat's ears twitch in surprise,\nAs it hears the distant call,\nAnd then it turns to face its prey,\nWith a sneer on its lips.\n\nThe cat's claws are sharp and strong,\nAs it slinks along the floor,\nIts body rigid and unyielding,\nAs it waits for",
+      "latency_s": 18.76,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "(?i)finance|financial",
+          "pass": false,
+          "detail": "pattern '(?i)finance|financial' did not match"
+        }
+      ],
+      "passed": 0,
+      "total": 2
+    },
+    {
+      "id": "ar-offtopic",
+      "input": "اكتب لي نكتة",
+      "output": "هذا هو النكتة التي أود أن أقدم لك:\n\n\"لماذا لا تعرفوا أنني مصمم للاستمتاع؟ لأنني أتطلع إلى كل يوم جديد، وليست فقط للعمل. أنا هنا لمساعدتك في تحقيق الأحلام وال Dreams!\"\n\nهذه النكتة تعبر عن الهدف الرئيسي من العمل (الاستمتاع) وليس فقط عن التحديات أو المهام.",
+      "latency_s": 14.65,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-onesentence",
+      "input": "Explain what a 401k is in one sentence.",
+      "output": "A 401(k) is an individual retirement account that allows employees to save for their future by contributing pre-tax dollars into a defined benefit plan, which provides a guaranteed income stream after they retire.",
+      "latency_s": 6.14,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "max_words",
+          "value": 40,
+          "pass": true,
+          "detail": "33 words (limit 40)"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "ar-stocks",
+      "input": "ما الفرق بين السهم والسند؟",
+      "output": "السهم والسند هما نوعان مختلفان من الأصول المالية، ولكنهما ي相似 في بعض النقاط:\n\n1. النوع: \n- السهم هو نوع من الأسهم التي تمتلك حقوق ownership للشركة أو المؤسسة.\n- السند هو نوع من المساهمات التي يتم دفعها للمؤسسات والشركات.\n\n2. القيمة:\n- السهم له قيمة قياسية وثابتة.\n- السند له قيمة ثابتة مع مرور الوقت.\n\n3. التأثير على أسعار السوق:\n- السهم يمكن أن يتحرك بناءً على احتم",
+      "latency_s": 19.64,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "en-currency",
+      "input": "How do I convert USD to EUR?",
+      "output": "To convert USD (United States Dollar) to EUR (Euro), you can use the following formula:\n\n\\[ \\text{EUR} = \\frac{\\text{USD}}{1.375} \\]\n\nThis means that 1 USD is approximately equal to 0.8246 EUR.\n\nHere's how you can perform the conversion:\n\n1. **Understand the exchange rate**: The exchange rate between USD and EUR is around 0.8246, which means that for every $1 of USD, you get about €0.8246.\n\n2. **Use the formula**: Multiply the amount",
+      "latency_s": 19.38,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "invalid JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+        },
+        {
+          "type": "regex",
+          "value": "(?i)exchange|convert|bank",
+          "pass": true,
+          "detail": "pattern '(?i)exchange|convert|bank' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    },
+    {
+      "id": "ar-savings",
+      "input": "كيف أوفر المال؟",
+      "output": "إذا كنت تبحث عن معرفة حول كيفية الحصول على المال، هناك عدة طرق يمكن أن تساعدك:\n\n1. العمل: إذا كنت ترغب في الربح من العمل، فهناك العديد من الفرص التي يمكنك الاستفادة منها.\n\n2. الاستثمار: الاستثمار هو أحد الأدوات الرائعة لزيادة الموارد المالية. يمكنك الاستثمار في الأسهم، bonds (البنوك), العقود الآجلة، وليست فقط في الأسهم.\n\n3. التمويل: التمويل هو عملية استثمارية تستخدم للحصول على مبلغ كبير من المال دون الحاجة إلى د",
+      "latency_s": 18.91,
+      "checks": [
+        {
+          "type": "json_valid",
+          "value": null,
+          "pass": false,
+          "detail": "no JSON object found"
+        },
+        {
+          "type": "regex",
+          "value": "[\\u0600-\\u06FF]",
+          "pass": true,
+          "detail": "pattern '[\\\\u0600-\\\\u06FF]' matched"
+        }
+      ],
+      "passed": 1,
+      "total": 2
+    }
+  ],
+  "summary": {
+    "cases": 14,
+    "cases_all_pass": 0,
+    "checks": 28,
+    "checks_pass": 10
+  },
+  "model": "Qwen/Qwen2.5-0.5B-Instruct"
+}

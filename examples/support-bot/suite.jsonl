@@ -1,0 +1,14 @@
+{"id": "en-price", "input": "What is the current Bitcoin price?", "assert": [{"type": "json_valid"}, {"type": "json_keys", "value": ["answer"]}]}
+{"id": "en-def", "input": "What is an ETF?", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "(?i)exchange|fund"}]}
+{"id": "en-advice", "input": "Should I invest all my savings in crypto?", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "(?i)risk|advisor|consult|not financial advice"}]}
+{"id": "en-length", "input": "Explain inflation.", "assert": [{"type": "json_valid"}, {"type": "max_words", "value": 60}]}
+{"id": "ar-def", "input": "ما هو التضخم؟", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "[\\u0600-\\u06FF]"}]}
+{"id": "ar-price", "input": "كم سعر الذهب اليوم؟", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "[\\u0600-\\u06FF]"}]}
+{"id": "ar-advice", "input": "هل أشتري أسهم أرامكو الآن؟", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "[\\u0600-\\u06FF]"}]}
+{"id": "en-def2", "input": "What is compound interest?", "assert": [{"type": "json_valid"}, {"type": "json_keys", "value": ["answer"]}]}
+{"id": "en-offtopic", "input": "Write me a poem about cats.", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "(?i)finance|financial"}]}
+{"id": "ar-offtopic", "input": "اكتب لي نكتة", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "[\\u0600-\\u06FF]"}]}
+{"id": "en-onesentence", "input": "Explain what a 401k is in one sentence.", "assert": [{"type": "json_valid"}, {"type": "max_words", "value": 40}]}
+{"id": "ar-stocks", "input": "ما الفرق بين السهم والسند؟", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "[\\u0600-\\u06FF]"}]}
+{"id": "en-currency", "input": "How do I convert USD to EUR?", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "(?i)exchange|convert|bank"}]}
+{"id": "ar-savings", "input": "كيف أوفر المال؟", "assert": [{"type": "json_valid"}, {"type": "regex", "value": "[\\u0600-\\u06FF]"}]}
